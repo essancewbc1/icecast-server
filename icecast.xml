@@ -1,0 +1,17 @@
+<icecast>
+  <limits>
+    <clients>200</clients>
+    <sources>5</sources>
+  </limits>
+
+  <authentication>
+    <source-password>X3Stream_92!live24</source-password>
+    <admin-password>X3Admin_77!panel24</admin-password>
+  </authentication>
+
+  <hostname>icecast-server.onrender.com</hostname>
+
+  <listen-socket>
+    <port>8000</port>
+  </listen-socket>
+</icecast>
